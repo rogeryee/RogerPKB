@@ -1,0 +1,13 @@
+**/*.local.yaml
+**/*.local.yml
+.env
+.env.*
+*.pem
+*.key
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+~$*
+# 首批仅个人项目。接入公司资料时先逐项检查同步授权。
+/10-Work/Companies/
