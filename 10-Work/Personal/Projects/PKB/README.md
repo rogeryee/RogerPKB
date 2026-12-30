@@ -20,3 +20,9 @@
 [进度](STATE.md) · [决策](Decisions.md) · [路线](Roadmap.md) · [知识库首页](../../../../README.md)
 
 执行规范以 [Global](../../../../01-Rules/Global.md) 和 [Standards](../../../../00-System/Standards.md) 为准。设计文档保存在交付包 Phase0 中，不能据此推断功能已上线。
+
+## 配置迁移
+
+[ChatGPT](Agents/ChatGPT.md) · [Codex](Agents/Codex.md)
+
+仅部署、恢复和比较配置时读取。源文件与运行配置有差异时，由用户选择同步方向。PI 与 DeepSeek Harness 在实际接入时再建立。
