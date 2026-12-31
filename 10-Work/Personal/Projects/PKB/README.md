@@ -15,7 +15,7 @@
 - E 场景：使用知识库管理 RogerPKB 自身。
 - C 场景：使用业财中台验证实际业务开发。
 
-当前处于 Phase 1：最小知识库建设与 Codex 验证。当前仅启用个人项目，C 场景尚未开展。
+当前处于 Phase 1：最小知识库建设与 Codex 验证。V0.1 个人知识管理闭环已通过，下一接入端为 DeepSeek Harness。当前仅启用个人项目，C 场景尚未开展。
 
 [进度](STATE.md) · [决策](Decisions.md) · [路线](Roadmap.md) · [知识库首页](../../../../README.md)
 
