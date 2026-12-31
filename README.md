@@ -6,7 +6,7 @@
 
 ## 记录一篇知识
 
-先搜索相同主题，再按[目录规范](00-System/Structure.md)选归属，套用[最小模板](00-System/Standards.md)。不确定归属时先写入 90-Inbox。没有实际内容的目录可以保持不存在。
+使用 `PKB:CAPTURE` 采集非公司知识到 `90-Inbox/`。若无法写入，按返回的路径手动保存[草稿](00-System/Standards.md)。用 `PKB:ORGANIZE` 查看整理建议，确认后按[目录规范](00-System/Structure.md)转正或合并。详见[接入协议](00-System/AgentProtocol.md)。没有实际内容的目录可以保持不存在。
 
 ## 第一次检查
 
